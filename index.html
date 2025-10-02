@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>TechZone - Noticias y Gadgets</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      color: #333;
+    }
+
+    /* Encabezado */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #222;
+      color: white;
+      padding: 15px 30px;
+    }
+    header .logo {
+      font-weight: bold;
+      font-size: 20px;
+    }
+    header .titulo {
+      font-size: 22px;
+      text-transform: uppercase;
+      color: #00bcd4;
+    }
+    header .iconos {
+      font-size: 20px;
+    }
+
+    /* Layout principal */
+    main {
+      display: grid;
+      grid-template-columns: 200px 1fr 250px;
+      gap: 15px;
+      padding: 20px;
+    }
+
+    /* Menú lateral */
+    nav {
+      background: #333;
+      padding: 10px;
+      border-radius: 8px;
+    }
+    nav a {
+      display: block;
+      padding: 12px;
+      margin: 8px 0;
+      text-align: center;
+      text-decoration: none;
+      background: #555;
+      color: white;
+      border-radius: 6px;
+      transition: background 0.3s;
+    }
+    nav a:hover {
+      background: #00bcd4;
+    }
+
+    /* Contenido central */
+    .contenido {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 15px;
+    }
+    .card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+      overflow: hidden;
+    }
+    .card iframe {
+      width: 100%;
+      height: 200px;
+      border: none;
+    }
+    .card p {
+      padding: 10px;
+    }
+
+    /* Columna derecha */
+    aside {
+      background: #fff;
+      border-radius: 10px;
+      padding: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    }
+    aside h3 {
+      text-align: center;
+      color: #00bcd4;
+    }
+    aside img {
+      width: 100%;
+      margin-bottom: 15px;
+      border-radius: 6px;
+    }
+
+    /* Pie de página */
+    footer {
+      display: flex;
+      justify-content: space-around;
+      background: #222;
+      color: white;
+      padding: 15px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Encabezado -->
+  <header>
+    <div class="logo">⚡ TechZone</div>
+    <div class="titulo">Noticias y Gadgets</div>
+    <div class="iconos">🔍 ⚙️ ✉️</div>
+  </header>
+
+  <!-- Cuerpo principal -->
+  <main>
+    <!-- Menú lateral -->
+    <nav>
+      <a href="#">Inicio</a>
+      <a href="#">Noticias</a>
+      <a href="#">Reseñas</a>
+      <a href="#">Contacto</a>
+    </nav>
+
+    <!-- Contenido central -->
+    <section class="contenido">
+      <div class="card">
+        <iframe src="https://www.youtube.com/embed/0_DjDdfqtUE" allowfullscreen></iframe>
+        <p><b>WWDC 2025 Keynote:</b> La presentación principal de Apple en su evento para desarrolladores. :contentReference[oaicite:0]{index=0}</p>
+      </div>
+      <div class="card">
+        <iframe src="https://www.youtube.com/embed/kKyid1WmVLg" allowfullscreen></iframe>
+        <p><b>Inside Apple 2025 Launch Event:</b> Cobertura tras bastidores del evento de lanzamiento. :contentReference[oaicite:1]{index=1}</p>
+      </div>
+      <div class="card">
+        <iframe src="https://www.youtube.com/embed/H3KnMyojEQU" allowfullscreen></iframe>
+        <p><b>Apple Event Sept 9 2025:</b> Evento oficial de Apple con anuncios importantes. :contentReference[oaicite:2]{index=2}</p>
+      </div>
+      <div class="card">
+        <iframe src="https://www.youtube.com/embed/krSkepdSCUM" allowfullscreen></iframe>
+        <p><b>Qué esperar del Apple Event 2025:</b> Rumores y predicciones antes del anuncio. :contentReference[oaicite:3]{index=3}</p>
+      </div>
+    </section>
+
+    <!-- Columna derecha -->
+    <aside>
+      <h3>Publicidad</h3>
+      <img src="https://picsum.photos/250/150?random=3" alt="Ad 1">
+      <img src="https://picsum.photos/250/150?random=4" alt="Ad 2">
+    </aside>
+  </main>
+
+  <!-- Pie de página -->
+  <footer>
+    <div>© 2025 TechZone - Todos los derechos reservados</div>
+    <div>Síguenos en redes sociales</div>
+  </footer>
+
+</body>
+</html>
